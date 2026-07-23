@@ -1,1 +1,1 @@
-# Syntecxhub_-House_Price_Prediction
+# Syntecxhub_-ML
